@@ -1,0 +1,15 @@
+azure-cognitiveservices-speech
+anyio
+elevenlabs
+keyboard
+mutagen
+obs_websocket_py
+openai
+pydantic
+pygame-ce
+rich
+soundfile
+requests
+sounddevice
+numpy
+tiktoken
